@@ -1,0 +1,39 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  user-select: none;
+}
+
+.logo__image {
+  display: block;
+  height: auto;
+}
+
+.logo--small .logo__image {
+  width: 120px;
+  height: auto;
+}
+
+.logo--medium .logo__image {
+  width: 180px;
+  height: auto;
+}
+
+.logo--large .logo__image {
+  width: 240px;
+  height: auto;
+}
+
+@media (max-width: 768px) {
+  .logo--small .logo__image {
+    width: 100px;
+  }
+  
+  .logo--medium .logo__image {
+    width: 140px;
+  }
+  
+  .logo--large .logo__image {
+    width: 180px;
+  }
+}

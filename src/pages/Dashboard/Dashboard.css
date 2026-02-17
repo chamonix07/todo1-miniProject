@@ -1,0 +1,100 @@
+.dashboard {
+  min-height: 100vh;
+  background: var(--background);
+  color: var(--text-color);
+}
+
+.dashboard-header {
+  background: var(--background-secondary);
+  padding: 100px 24px;
+  border-bottom: 1px solid var(--border-color);
+  position: relative;
+}
+
+.header-content {
+  max-width: 736px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo {
+  height: 48px;
+  width: auto;
+}
+
+.header-actions {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.user-name {
+  color: var(--text-color);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.theme-toggle {
+  background: transparent;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  transition: background 0.2s ease;
+  color: var(--text-color);
+}
+
+.theme-toggle:hover {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+[data-theme='dark'] .theme-toggle:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.dashboard-main {
+  max-width: 736px;
+  margin: 0 auto;
+  padding: 24px;
+  margin-top: -50px;
+  position: relative;
+}
+
+.add-todo-section {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 64px;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  .dashboard-header {
+    padding: 48px 16px;
+  }
+  
+  .header-actions {
+    top: 16px;
+    right: 16px;
+  }
+  
+  .logo {
+    height: 36px;
+  }
+  
+  .dashboard-main {
+    padding: 16px;
+  }
+  
+  .add-todo-section {
+    flex-direction: column;
+  }
+}

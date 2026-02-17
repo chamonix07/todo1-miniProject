@@ -1,0 +1,52 @@
+.profile-menu-trigger {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background-color 0.2s ease;
+  user-select: none;
+}
+
+.profile-menu-trigger:hover {
+  background-color: rgba(94, 96, 206, 0.1);
+}
+
+.profile-name {
+  color: var(--text-color);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.profile-arrow {
+  color: var(--text-secondary);
+  font-size: 12px;
+  transition: transform 0.2s ease;
+}
+
+.profile-menu-trigger:hover .profile-arrow {
+  color: var(--text-color);
+}
+
+/* Dark mode dropdown styling */
+[data-theme='dark'] .ant-dropdown-menu {
+  background-color: #262626 !important;
+  border: 1px solid #333333 !important;
+}
+
+[data-theme='dark'] .ant-dropdown-menu-item {
+  color: #F2F2F2 !important;
+}
+
+[data-theme='dark'] .ant-dropdown-menu-item:hover {
+  background-color: #333333 !important;
+}
+
+[data-theme='dark'] .ant-dropdown-menu-item-icon {
+  color: #D9D9D9 !important;
+}
+
+[data-theme='dark'] .ant-dropdown-menu-item-divider {
+  background-color: #333333 !important;
+}

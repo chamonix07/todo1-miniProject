@@ -1,0 +1,60 @@
+.checkbox-container {
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+  user-select: none;
+}
+
+.checkbox-input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+  height: 0;
+  width: 0;
+}
+
+.checkbox-custom {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border: 2px solid #262626;
+  border-radius: 50%;
+  background-color: transparent;
+  transition: all 0.2s ease;
+}
+
+.checkbox-custom.checked {
+  background-color: #5E60CE;
+  border-color: #5E60CE;
+}
+
+.checkbox-icon {
+  color: white;
+  font-size: 16px;
+}
+
+.checkbox-container:hover .checkbox-custom {
+  background-color: rgba(30, 111, 159, 0.1);
+}
+
+.checkbox-container:hover .checkbox-custom.checked {
+  background-color: #8D84FA;
+  border-color: #8D84FA;
+}
+
+.checkbox-input:disabled + .checkbox-custom {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Dark Mode Styling */
+[data-theme='dark'] .checkbox-custom {
+  border-color: #4EA8DE;
+}
+
+[data-theme='dark'] .checkbox-custom.checked {
+  background-color: #5E60CE;
+  border-color: #5E60CE;
+}
