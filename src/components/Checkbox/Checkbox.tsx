@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { memo } from 'react';
 import { CheckOutlined } from '@ant-design/icons';
 import './Checkbox.css';
 
@@ -25,4 +25,4 @@ const Checkbox: React.FC<CheckboxProps> = ({ checked, onChange, disabled = false
   );
 };
 
-export default Checkbox;
+export default memo(Checkbox);

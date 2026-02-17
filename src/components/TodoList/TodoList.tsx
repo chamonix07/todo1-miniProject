@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { memo, useMemo } from 'react';
 import { FileAddOutlined } from '@ant-design/icons';
 import Task from '../Task/Task';
 import { Todo } from '../../types';
@@ -12,8 +12,15 @@ interface TodoListProps {
 }
 
 const TodoList: React.FC<TodoListProps> = ({ todos, onToggle, onDelete, loading }) => {
-  const completedCount = todos.filter(todo => todo.completed).length;
-  const totalCount = todos.length;
+  const { completedCount, totalCount } = useMemo(() => {
+    const completed = todos.filter(todo => todo.completed).length;
+    return {
+      completedCount: completed,
+      totalCount: todos.length
+    };
+  }, [todos]);
+
+  const emptyIcon = useMemo(() => <FileAddOutlined className="empty-icon" />, []);
 
   if (loading) {
     return (
@@ -47,7 +54,7 @@ const TodoList: React.FC<TodoListProps> = ({ todos, onToggle, onDelete, loading 
           </div>
         </div>
         <div className="empty-state">
-          <FileAddOutlined className="empty-icon" />
+          {emptyIcon}
           <p className="empty-text">
             <strong>Belum ada tugas saat ini</strong>
           </p>
@@ -85,4 +92,4 @@ const TodoList: React.FC<TodoListProps> = ({ todos, onToggle, onDelete, loading 
   );
 };
 
-export default TodoList;
+export default memo(TodoList);

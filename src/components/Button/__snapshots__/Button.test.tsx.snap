@@ -1,0 +1,10 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Button Component > matches snapshot 1`] = `
+<button
+  class="custom-button primary "
+  type="button"
+>
+  Snapshot Button
+</button>
+`;

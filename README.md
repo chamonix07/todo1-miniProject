@@ -4,14 +4,28 @@ Dashboard aplikasi Todo dengan React yang terintegrasi dengan JSONPlaceholder AP
 
 ## Tech Stack
 
+### Core
 - **React** - UI Library
 - **TypeScript** - Type Safety
 - **Redux** - State Management
 - **Redux-Thunk** - Async Middleware
 - **React Router** - Routing
 - **Vite** - Build Tool
-- **Ant Design** - UI Components (optional)
+- **Ant Design** - UI Components
 - **Axios** - HTTP Client
+
+### Testing
+- **Vitest** - Unit Testing Framework
+- **React Testing Library** - Component Testing
+- **@testing-library/jest-dom** - DOM Matchers
+- **Cypress** - E2E Testing Framework
+
+### PWA & Performance
+- **vite-plugin-pwa** - PWA Integration
+- **Workbox** - Service Worker & Caching
+- **React.memo** - Component Memoization
+- **useCallback/useMemo** - Hook Optimization
+- **React.lazy & Suspense** - Code Splitting
 
 ## Installation
 
@@ -38,6 +52,45 @@ npm run build
 ```bash
 npm run preview
 ```
+
+## Testing
+
+### Unit Testing
+
+**Run tests:**
+
+```bash
+npm test                  # Interactive mode (watch)
+npm test -- --run         # Run once
+npm run test:ui           # Open Vitest UI
+npm run test:coverage     # Run with coverage report
+```
+
+### E2E Testing
+
+**Run E2E tests:**
+
+```bash
+npm run cypress:open      # Open Cypress UI (interactive)
+npm run cypress:run       # Run in headless mode
+npm run test:e2e          # Run E2E with dev server
+npm run test:all          # Run unit + E2E tests
+```
+
+## Progressive Web App (PWA)
+
+Aplikasi ini mendukung PWA dengan fitur:
+
+```bash
+npm run build
+npm run preview
+```
+
+**Install PWA:**
+
+1. Buka http://localhost:4173/ di browser
+2. Klik tombol "Install" atau tunggu install prompt di address bar
+3. PWA akan terinstall sebagai app
 
 ## Predefined Users (userId 1-10)
 

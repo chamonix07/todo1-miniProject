@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { memo, useCallback } from 'react';
 import './Input.css';
 
 interface InputProps {
@@ -20,17 +20,24 @@ const Input: React.FC<InputProps> = ({
   disabled = false,
   className = ''
 }) => {
+  const handleChange = useCallback(
+    (e: React.ChangeEvent<HTMLInputElement>) => {
+      onChange(e.target.value);
+    },
+    [onChange]
+  );
+
   return (
     <input
       type={type}
       className={`custom-input ${className}`}
       placeholder={placeholder}
       value={value}
-      onChange={(e) => onChange(e.target.value)}
+      onChange={handleChange}
       onKeyPress={onKeyPress}
       disabled={disabled}
     />
   );
 };
 
-export default Input;
+export default memo(Input);

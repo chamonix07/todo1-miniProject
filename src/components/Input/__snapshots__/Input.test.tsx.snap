@@ -1,0 +1,10 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Input Component > matches snapshot 1`] = `
+<input
+  class="custom-input "
+  placeholder="Snapshot"
+  type="text"
+  value="Test"
+/>
+`;

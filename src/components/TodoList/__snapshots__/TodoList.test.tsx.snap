@@ -1,0 +1,353 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`TodoList Component > matches snapshot - empty state 1`] = `
+<div
+  class="todo-list-container"
+>
+  <div
+    class="todo-list-header"
+  >
+    <div
+      class="stat"
+    >
+      <span
+        class="stat-label created"
+      >
+        Belum Selesai
+      </span>
+      <span
+        class="stat-badge created"
+      >
+        0
+      </span>
+    </div>
+    <div
+      class="stat"
+    >
+      <span
+        class="stat-label done"
+      >
+        Selesai
+      </span>
+      <span
+        class="stat-badge done"
+      >
+        0 dari 0
+      </span>
+    </div>
+  </div>
+  <div
+    class="empty-state"
+  >
+    <span
+      aria-label="file-add"
+      class="anticon anticon-file-add empty-icon"
+      role="img"
+    >
+      <svg
+        aria-hidden="true"
+        data-icon="file-add"
+        fill="currentColor"
+        focusable="false"
+        height="1em"
+        viewBox="64 64 896 896"
+        width="1em"
+      >
+        <path
+          d="M854.6 288.6L639.4 73.4c-6-6-14.1-9.4-22.6-9.4H192c-17.7 0-32 14.3-32 32v832c0 17.7 14.3 32 32 32h640c17.7 0 32-14.3 32-32V311.3c0-8.5-3.4-16.7-9.4-22.7zM790.2 326H602V137.8L790.2 326zm1.8 562H232V136h302v216a42 42 0 0042 42h216v494zM544 472c0-4.4-3.6-8-8-8h-48c-4.4 0-8 3.6-8 8v108H372c-4.4 0-8 3.6-8 8v48c0 4.4 3.6 8 8 8h108v108c0 4.4 3.6 8 8 8h48c4.4 0 8-3.6 8-8V644h108c4.4 0 8-3.6 8-8v-48c0-4.4-3.6-8-8-8H544V472z"
+        />
+      </svg>
+    </span>
+    <p
+      class="empty-text"
+    >
+      <strong>
+        Belum ada tugas saat ini
+      </strong>
+    </p>
+    <p
+      class="empty-subtext"
+    >
+      Buat tugas dan mulai kelola form di atas
+    </p>
+  </div>
+</div>
+`;
+
+exports[`TodoList Component > matches snapshot - loading state 1`] = `
+<div
+  class="todo-list-container"
+>
+  <div
+    class="todo-list-header"
+  >
+    <div
+      class="stat"
+    >
+      <span
+        class="stat-label created"
+      >
+        Belum Selesai
+      </span>
+      <span
+        class="stat-badge created"
+      >
+        0
+      </span>
+    </div>
+    <div
+      class="stat"
+    >
+      <span
+        class="stat-label done"
+      >
+        Selesai
+      </span>
+      <span
+        class="stat-badge done"
+      >
+        0 dari 0
+      </span>
+    </div>
+  </div>
+  <div
+    class="loading-state"
+  >
+    Loading...
+  </div>
+</div>
+`;
+
+exports[`TodoList Component > matches snapshot with todos 1`] = `
+<div
+  class="todo-list-container"
+>
+  <div
+    class="todo-list-header"
+  >
+    <div
+      class="stat"
+    >
+      <span
+        class="stat-label created"
+      >
+        Belum Selesai
+      </span>
+      <span
+        class="stat-badge created"
+      >
+        2
+      </span>
+    </div>
+    <div
+      class="stat"
+    >
+      <span
+        class="stat-label done"
+      >
+        Selesai
+      </span>
+      <span
+        class="stat-badge done"
+      >
+        1
+         dari 
+        3
+      </span>
+    </div>
+  </div>
+  <div
+    class="todo-list"
+  >
+    <div
+      class="task-item"
+    >
+      <div
+        class="task-content"
+      >
+        <label
+          class="checkbox-container"
+        >
+          <input
+            class="checkbox-input"
+            type="checkbox"
+          />
+          <span
+            class="checkbox-custom "
+          />
+        </label>
+        <span
+          class="task-title "
+        >
+          Todo 1
+        </span>
+      </div>
+      <span
+        aria-describedby="test-id"
+      >
+        <button
+          class="custom-button danger "
+          type="button"
+        >
+          <span
+            class="button-icon"
+          >
+            <span
+              aria-label="delete"
+              class="anticon anticon-delete"
+              role="img"
+            >
+              <svg
+                aria-hidden="true"
+                data-icon="delete"
+                fill="currentColor"
+                focusable="false"
+                height="1em"
+                viewBox="64 64 896 896"
+                width="1em"
+              >
+                <path
+                  d="M360 184h-8c4.4 0 8-3.6 8-8v8h304v-8c0 4.4 3.6 8 8 8h-8v72h72v-80c0-35.3-28.7-64-64-64H352c-35.3 0-64 28.7-64 64v80h72v-72zm504 72H160c-17.7 0-32 14.3-32 32v32c0 4.4 3.6 8 8 8h60.4l24.7 523c1.6 34.1 29.8 61 63.9 61h454c34.2 0 62.3-26.8 63.9-61l24.7-523H888c4.4 0 8-3.6 8-8v-32c0-17.7-14.3-32-32-32zM731.3 840H292.7l-24.2-512h487l-24.2 512z"
+                />
+              </svg>
+            </span>
+          </span>
+        </button>
+      </span>
+    </div>
+    <div
+      class="task-item"
+    >
+      <div
+        class="task-content"
+      >
+        <label
+          class="checkbox-container"
+        >
+          <input
+            checked=""
+            class="checkbox-input"
+            type="checkbox"
+          />
+          <span
+            class="checkbox-custom checked"
+          >
+            <span
+              aria-label="check"
+              class="anticon anticon-check checkbox-icon"
+              role="img"
+            >
+              <svg
+                aria-hidden="true"
+                data-icon="check"
+                fill="currentColor"
+                focusable="false"
+                height="1em"
+                viewBox="64 64 896 896"
+                width="1em"
+              >
+                <path
+                  d="M912 190h-69.9c-9.8 0-19.1 4.5-25.1 12.2L404.7 724.5 207 474a32 32 0 00-25.1-12.2H112c-6.7 0-10.4 7.7-6.3 12.9l273.9 347c12.8 16.2 37.4 16.2 50.3 0l488.4-618.9c4.1-5.1.4-12.8-6.3-12.8z"
+                />
+              </svg>
+            </span>
+          </span>
+        </label>
+        <span
+          class="task-title completed"
+        >
+          Todo 2
+        </span>
+      </div>
+      <span
+        aria-describedby="test-id"
+      >
+        <button
+          class="custom-button danger "
+          type="button"
+        >
+          <span
+            class="button-icon"
+          >
+            <span
+              aria-label="delete"
+              class="anticon anticon-delete"
+              role="img"
+            >
+              <svg
+                aria-hidden="true"
+                data-icon="delete"
+                fill="currentColor"
+                focusable="false"
+                height="1em"
+                viewBox="64 64 896 896"
+                width="1em"
+              >
+                <path
+                  d="M360 184h-8c4.4 0 8-3.6 8-8v8h304v-8c0 4.4 3.6 8 8 8h-8v72h72v-80c0-35.3-28.7-64-64-64H352c-35.3 0-64 28.7-64 64v80h72v-72zm504 72H160c-17.7 0-32 14.3-32 32v32c0 4.4 3.6 8 8 8h60.4l24.7 523c1.6 34.1 29.8 61 63.9 61h454c34.2 0 62.3-26.8 63.9-61l24.7-523H888c4.4 0 8-3.6 8-8v-32c0-17.7-14.3-32-32-32zM731.3 840H292.7l-24.2-512h487l-24.2 512z"
+                />
+              </svg>
+            </span>
+          </span>
+        </button>
+      </span>
+    </div>
+    <div
+      class="task-item"
+    >
+      <div
+        class="task-content"
+      >
+        <label
+          class="checkbox-container"
+        >
+          <input
+            class="checkbox-input"
+            type="checkbox"
+          />
+          <span
+            class="checkbox-custom "
+          />
+        </label>
+        <span
+          class="task-title "
+        >
+          Todo 3
+        </span>
+      </div>
+      <span
+        aria-describedby="test-id"
+      >
+        <button
+          class="custom-button danger "
+          type="button"
+        >
+          <span
+            class="button-icon"
+          >
+            <span
+              aria-label="delete"
+              class="anticon anticon-delete"
+              role="img"
+            >
+              <svg
+                aria-hidden="true"
+                data-icon="delete"
+                fill="currentColor"
+                focusable="false"
+                height="1em"
+                viewBox="64 64 896 896"
+                width="1em"
+              >
+                <path
+                  d="M360 184h-8c4.4 0 8-3.6 8-8v8h304v-8c0 4.4 3.6 8 8 8h-8v72h72v-80c0-35.3-28.7-64-64-64H352c-35.3 0-64 28.7-64 64v80h72v-72zm504 72H160c-17.7 0-32 14.3-32 32v32c0 4.4 3.6 8 8 8h60.4l24.7 523c1.6 34.1 29.8 61 63.9 61h454c34.2 0 62.3-26.8 63.9-61l24.7-523H888c4.4 0 8-3.6 8-8v-32c0-17.7-14.3-32-32-32zM731.3 840H292.7l-24.2-512h487l-24.2 512z"
+                />
+              </svg>
+            </span>
+          </span>
+        </button>
+      </span>
+    </div>
+  </div>
+</div>
+`;

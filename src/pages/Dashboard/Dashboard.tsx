@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useCallback, useMemo } from 'react';
 import { useDispatch, useSelector } from 'react-redux';
 import { useNavigate } from 'react-router-dom';
 import { PlusOutlined } from '@ant-design/icons';
@@ -31,7 +31,7 @@ const Dashboard: React.FC = () => {
     }
   }, [dispatch, user]);
 
-  const handleAddTodo = () => {
+  const handleAddTodo = useCallback(() => {
     const title = newTodoTitle.trim();
     
     if (!title) {
@@ -47,19 +47,19 @@ const Dashboard: React.FC = () => {
     dispatch(addTodo(title, user?.id) as any);
     setNewTodoTitle('');
     messageApi.success('Todo berhasil ditambahkan');
-  };
+  }, [newTodoTitle, dispatch, user, messageApi]);
 
-  const handleKeyPress = (e: React.KeyboardEvent<HTMLInputElement>) => {
+  const handleKeyPress = useCallback((e: React.KeyboardEvent<HTMLInputElement>) => {
     if (e.key === 'Enter') {
       handleAddTodo();
     }
-  };
+  }, [handleAddTodo]);
 
-  const handleToggle = (todo: Todo) => {
+  const handleToggle = useCallback((todo: Todo) => {
     dispatch(toggleTodo(todo) as any);
-  };
+  }, [dispatch]);
 
-  const handleDelete = (id: number) => {
+  const handleDelete = useCallback((id: number) => {
     messageApi
       .open({
         type: 'loading',
@@ -70,23 +70,25 @@ const Dashboard: React.FC = () => {
         dispatch(deleteTodo(id) as any);
         return messageApi.success('Todo berhasil dihapus', 2);
       });
-  };
+  }, [dispatch, messageApi]);
 
-  const handleLogout = () => {
+  const handleLogout = useCallback(() => {
     dispatch(logout() as any);
     messageApi.success('Logout berhasil');
     setTimeout(() => {
       window.location.reload();
     }, 500);
-  };
+  }, [dispatch, messageApi]);
 
-  const handleThemeToggle = () => {
+  const handleThemeToggle = useCallback(() => {
     dispatch(toggleTheme() as any);
-  };
+  }, [dispatch]);
 
-  const handleSignIn = () => {
+  const handleSignIn = useCallback(() => {
     navigate('/login');
-  };
+  }, [navigate]);
+
+  const plusIcon = useMemo(() => <PlusOutlined />, []);
 
   return (
     <>
@@ -119,7 +121,7 @@ const Dashboard: React.FC = () => {
           <Button
             onClick={handleAddTodo}
             variant="primary"
-            icon={<PlusOutlined />}
+            icon={plusIcon}
           >
             Tambah
           </Button>
